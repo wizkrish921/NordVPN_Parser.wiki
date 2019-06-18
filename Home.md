@@ -4,4 +4,5 @@ Python parser for NordVPN server configs (udp and tcp settings). This script aut
 
 Use this together with DD-WRT NordVPN scripts provided by https://tobsetobse.github.io/DD-WRT_NordVPN/
 
+
 Python ver 3.7.2
