@@ -6,4 +6,6 @@ Use this together with DD-WRT NordVPN scripts provided by https://tobsetobse.git
 
 ### How to use these scripts
 
+The NordVPN_Parser scripts downloads the udp or tcp config files for the servers in NordVPN, parses them and places them in appropriate files and directory automatically. It creates a CA Cert file, TLS Auth Key file and openvpn.conf file which is all that is required to run the VPN service.
+ 
 Python ver 3.7.2
